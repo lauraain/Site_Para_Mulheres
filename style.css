@@ -1,0 +1,141 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff0f3;
+  color: #333;
+}
+
+header {
+  background-color: #b30059;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+main {
+  padding: 2rem;
+}
+
+.botoes {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.botoes button {
+  margin: 0.5rem;
+  padding: 1rem;
+  background-color: #ff6699;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.botoes button:hover {
+  background-color: #cc3366;
+}
+
+.info {
+  background-color: #ffe6eb;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.denuncia {
+  text-align: center;
+}
+
+.botao-denuncia {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  background-color: #e60073;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.botao-denuncia:hover {
+  background-color: #b30059;
+}
+
+footer {
+  background-color: #b30059;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+.simbolo-feminino {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 3rem;
+  color: #ffffff;
+  animation: flutuar 3s ease-in-out infinite;
+  z-index: 1000;
+  opacity: 0.7;
+}
+
+@keyframes flutuar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+.centralizar-botao {
+  text-align: center;
+  margin-top: 2rem;
+}
+.lei-central {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.botao-direitos {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  background-color: #f9c6d4; /* rosa bem claro */
+  color: #b30059;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.botao-direitos:hover {
+  background-color: #d66883; /* tom um pouco mais forte ao passar o mouse */
+}
+#simbolos-flutuantes {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+}
+
+.simbolo-flutuante {
+  position: absolute;
+  color: #610c37;
+  opacity: 0.2;
+  animation: flutuar-livre linear infinite;
+}
+
+@keyframes flutuar-livre {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(-100vh) rotate(360deg);
+  }
+}
